@@ -88,6 +88,7 @@ def build_report():
     direction = "có drift" if drift else "không drift"
     lines = [
         "# So sánh mô hình dự báo giá BID", "",
+        "Xem [hướng dẫn chạy dự án](RUNNING.md) để tái lập kết quả.", "",
         "## Dữ liệu và cách đánh giá", "",
         f"Giá mục tiêu là giá điều chỉnh trong file Excel, gồm {len(d):,} phiên. Các chỉ số giá dùng đơn vị gốc của file. "
         f"Audit ghi nhận {audit['ohlc_flags']} phiên có cờ bất nhất OHLC và {audit['zero_volume']} phiên có khối lượng bằng 0.", "",
@@ -104,7 +105,7 @@ def build_report():
         "Mô hình dùng cửa sổ lịch sử mở rộng, cập nhật tham số mỗi 20 mốc và chốt cấu hình theo validation. "
         "ARIMA dự báo log giá nhiều bước. Hai mô hình cây dự báo trực tiếp lợi suất log tích lũy của từng chân trời. "
         "Naive giữ nguyên giá tại mốc phát hành, còn Drift dùng lợi suất log trung bình đã quan sát.", "",
-        "![Giá, khối lượng, lợi suất và độ biến động theo tập](../outputs/figures/data_splits.png)", "",
+        "![Giá, khối lượng, lợi suất và độ biến động theo tập](outputs/figures/data_splits.png)", "",
         "## Kết quả ngoài mẫu", "",
         "| Phiên | Mô hình | MAE ↓ | RMSE ↓ | sMAPE (%) ↓ | MASE ↓ | Giảm MAE so với Naive (%) ↑ | Đúng hướng (%) ↑ |",
         "|---:|---|---:|---:|---:|---:|---:|---:|",
@@ -116,7 +117,7 @@ def build_report():
     lines += [
         "", "MASE dùng sai số Naive một phiên trên train làm mẫu số. Cột giảm MAE dùng Naive cùng chân trời trên test. "
         "Tỷ lệ đúng hướng tính trên các phiên có giá thay đổi. Naive luôn dự báo đi ngang nên cột này để trống.", "",
-        "![Mức cải thiện MAE so với Naive theo chân trời](../outputs/figures/model_comparison.png)", "",
+        "![Mức cải thiện MAE so với Naive theo chân trời](outputs/figures/model_comparison.png)", "",
         "## Kết quả này có ý nghĩa gì?", "",
     ]
     for h, subset in table.groupby("horizon"):
@@ -219,7 +220,7 @@ def build_report():
             f"{before['coverage_pct']:.2f}% với ARIMA. Độ rộng trung bình tương ứng là {after['width']:.3f} và "
             f"{before['width']:.3f}, interval score là {after['interval_score']:.3f} và {before['interval_score']:.3f}. "
             "Dự báo điểm vẫn lấy từ ARIMA. GARCH cung cấp thêm ước lượng độ bất định ở chân trời một phiên.",
-            "", "![Dự báo phương sai một phiên](../outputs/figures/garch_risk.png)",
+            "", "![Dự báo phương sai một phiên](outputs/figures/garch_risk.png)",
         ]
     else:
         lines += ["", "Tiêu chí chẩn đoán trên train chưa ủng hộ chạy GARCH trong cấu hình này."]
@@ -240,12 +241,11 @@ def build_report():
         "", "Kết quả áp dụng cho một mã và mẫu lịch sử kết thúc tháng 12/2025. Nguồn chưa có lịch sử phiên bản giá "
         "điều chỉnh tại từng thời điểm, nên backtest sử dụng bản chụp hồi cứu. Báo cáo đo sai số dự báo lịch sử "
         "và chưa lượng hóa hiệu quả giao dịch sau chi phí. Khoảng dự báo hỗ trợ mô tả kịch bản giá trong mẫu nghiên cứu.", "",
-        "[Dự báo theo từng mốc](../outputs/test_forecasts.csv) · [Chỉ số đầy đủ](../outputs/test_metrics.csv) · "
-        "[MAE theo quý](../outputs/quarterly_mae.csv) · [MAE theo chế độ](../outputs/regime_mae.csv)", "",
+        "[Dự báo theo từng mốc](outputs/test_forecasts.csv) · [Chỉ số đầy đủ](outputs/test_metrics.csv) · "
+        "[MAE theo quý](outputs/quarterly_mae.csv) · [MAE theo chế độ](outputs/regime_mae.csv)", "",
         "[Tham khảo về rolling-origin cross-validation](https://otexts.com/fpptr/tscv.html) · "
         "[Tham khảo về dự báo phương sai GARCH](https://arch.readthedocs.io/en/stable/univariate/univariate_volatility_forecasting.html)", "",
     ]
-    report = ROOT / "reports" / "model_comparison.md"
-    report.parent.mkdir(exist_ok=True)
+    report = ROOT / "README.md"
     report.write_text("\n".join(lines), encoding="utf-8")
     return report
