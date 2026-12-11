@@ -1,0 +1,9 @@
+{
+  "pandas": "2.2.3",
+  "numpy": "2.2.5",
+  "statsmodels": "0.14.4",
+  "arch": "7.2.0",
+  "scikit-learn": "1.6.1",
+  "matplotlib": "3.10.1",
+  "xgboost": "3.0.0"
+}

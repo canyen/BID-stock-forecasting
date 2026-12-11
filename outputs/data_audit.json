@@ -1,0 +1,35 @@
+{
+  "rows": 2745,
+  "missing_numeric": 0,
+  "zero_volume": 0,
+  "ohlc_flags": 1,
+  "ohlc_dates": [
+    "2015-03-20"
+  ],
+  "train_end": 1921,
+  "test_start": 2333,
+  "features": [
+    "return_0",
+    "return_lag_1",
+    "return_lag_2",
+    "return_lag_3",
+    "return_lag_5",
+    "return_lag_10",
+    "return_lag_20",
+    "return_lag_60",
+    "momentum_5",
+    "volatility_5",
+    "relative_volume_5",
+    "momentum_10",
+    "volatility_10",
+    "relative_volume_10",
+    "momentum_20",
+    "volatility_20",
+    "relative_volume_20",
+    "momentum_60",
+    "volatility_60",
+    "relative_volume_60",
+    "intraday_range",
+    "volume_change"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "chosen": {
+    "1": {
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "min_samples_leaf": 32,
+        "min_samples_split": 64,
+        "max_features": 0.7,
+        "bootstrap": true
+      },
+      "validation_mae": 0.3816883772485287,
+      "radius": 0.03578138473096759,
+      "fit_rounds": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "5": {
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "min_samples_leaf": 32,
+        "min_samples_split": 64,
+        "max_features": 0.7,
+        "bootstrap": true
+      },
+      "validation_mae": 0.8370469091302715,
+      "radius": 0.06837403617067021,
+      "fit_rounds": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "20": {
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 3,
+        "min_samples_leaf": 32,
+        "min_samples_split": 64,
+        "max_features": 0.7,
+        "bootstrap": true
+      },
+      "validation_mae": 2.0577129646639327,
+      "radius": 0.15491979871128267,
+      "fit_rounds": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    }
+  },
+  "elapsed_seconds": 218.00048630032688
+}

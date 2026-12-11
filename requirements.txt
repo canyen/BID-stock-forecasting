@@ -1,0 +1,13 @@
+arch==7.2.0
+ipykernel==6.29.5
+matplotlib==3.10.1
+nbclient==0.10.2
+nbformat==5.10.4
+numpy==2.2.5
+openpyxl==3.1.5
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.15.2
+statsmodels==0.14.4
+xgboost-cpu==3.0.0; platform_system == "Windows" or platform_system == "Linux"
+xgboost==3.0.0; platform_system != "Windows" and platform_system != "Linux"

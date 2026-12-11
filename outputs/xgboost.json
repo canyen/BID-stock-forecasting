@@ -1,0 +1,113 @@
+{
+  "chosen": {
+    "1": {
+      "params": {
+        "n_estimators": 250,
+        "max_depth": 2,
+        "learning_rate": 0.025,
+        "min_child_weight": 12,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "reg_alpha": 0.02,
+        "reg_lambda": 5
+      },
+      "validation_mae": 0.3830765106583976,
+      "radius": 0.035255528774017504,
+      "fit_rounds": [
+        30,
+        27,
+        47,
+        60,
+        42,
+        53,
+        37,
+        37,
+        42,
+        47,
+        64,
+        47,
+        14,
+        39,
+        39,
+        14,
+        27,
+        29,
+        15,
+        29
+      ]
+    },
+    "5": {
+      "params": {
+        "n_estimators": 250,
+        "max_depth": 2,
+        "learning_rate": 0.025,
+        "min_child_weight": 12,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "reg_alpha": 0.02,
+        "reg_lambda": 5
+      },
+      "validation_mae": 0.8266270168925665,
+      "radius": 0.06680922769492964,
+      "fit_rounds": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "20": {
+      "params": {
+        "n_estimators": 250,
+        "max_depth": 2,
+        "learning_rate": 0.025,
+        "min_child_weight": 12,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "reg_alpha": 0.02,
+        "reg_lambda": 5
+      },
+      "validation_mae": 1.7658319039350854,
+      "radius": 0.1446660083674081,
+      "fit_rounds": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        2
+      ]
+    }
+  },
+  "elapsed_seconds": 25.81458149990067
+}

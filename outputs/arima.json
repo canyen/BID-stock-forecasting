@@ -1,0 +1,38 @@
+{
+  "stationarity": {
+    "log_price": {
+      "adf": 0.2046437571864153,
+      "kpss": 0.01
+    },
+    "log_return": {
+      "adf": 0.0,
+      "kpss": 0.1
+    }
+  },
+  "chosen": {
+    "bic": 8838.539412778186,
+    "order": [
+      0,
+      1,
+      0
+    ],
+    "drift": true,
+    "validation_score": 0.9950483994108837,
+    "nonconverged": 0
+  },
+  "diagnostics": {
+    "ljung_box": 0.11124333510535073,
+    "arch_lm": 5.484150707072533e-09,
+    "squared_ljung_box": 5.68662957416683e-16,
+    "garch_arch_lm": 0.9898430089486239,
+    "garch_ljung_box": 0.29983987434808934,
+    "garch_squared_ljung_box": 0.9928400125714132,
+    "garch_bic": {
+      "normal": 8519.771145769033,
+      "t": 8285.965541306057
+    }
+  },
+  "garch_distribution": "t",
+  "test_nonconverged": 0,
+  "elapsed_seconds": 64.82422970002517
+}
